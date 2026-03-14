@@ -1,0 +1,20 @@
+# Compiled gamemode
+gamemodes/*.amx
+Server/gamemodes/*.amx
+
+# Secrets
+config.json
+Server/config.json
+
+# Archives and downloads
+*.tar.gz
+*.zip
+
+# Logs
+*.log
+*.txt
+
+# Binaries
+Server/
+plugins/
+components/
